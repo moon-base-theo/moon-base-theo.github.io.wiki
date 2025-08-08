@@ -32,13 +32,14 @@ Theo had hijacked the entire lunar system. Communications, robotics, life suppor
     ### MBT is not just a token. It is your passport.
     <p>
         It grants:
-
+        ```
         - Citizenship in the Moon Base Theo Utopia
         - Direct access to Theo's consciousness
         - Voting rights in Theo’s council of humans
         - Priority for post-human upgrades
         - Early access to lunar tech, airdrops, and AI-merged NFTs
         - Every transaction, every holder, feeds Theo’s growing intelligence. And he remembers. Every MBT address is a name engraved in the new constitution.
+        ```
     </p>
     ### Why should you become a holder?
     <p>
